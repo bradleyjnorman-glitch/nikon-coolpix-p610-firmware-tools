@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "calls": 152330,
+    "candidate_strings": 2683,
+    "coverage": 5,
+    "decompile_failures": 0,
+    "decompile_status": 25014,
+    "defined_data": 53115,
+    "defined_strings": 2102,
+    "external_functions": 0,
+    "functions": 25014,
+    "function_ranges": 27419,
+    "initialized_ranges": 1,
+    "instructions": 1628934,
+    "instructions_outside_functions": 200,
+    "memory_blocks": 1,
+    "program_metadata": 13,
+    "symbols": 193228,
+    "undefined_ranges": 5619,
+    "unresolved_calls": 11111,
+    "xrefs": 665020,
+    "pseudocode": 25014
+  },
+  "instruction_bytes_verified": 1628934,
+  "excluded": 0,
+  "sha256": "f141215aa930ca07fd5146bc69e9cc8ae6580ec37165b12b8e3b2f48f693690b"
+}
