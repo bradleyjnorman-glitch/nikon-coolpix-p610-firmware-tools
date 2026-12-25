@@ -1,0 +1,6 @@
+/stock/
+/output/
+**/firmware.bin
+__pycache__/
+*.py[cod]
+*.tmp

@@ -1,0 +1,172 @@
+{
+  "locations": {
+    "adaptive_buffer": 2170940928,
+    "swap_body": 2170941060,
+    "timed_swap": 2170941148,
+    "timing_footer": 2170941224
+  },
+  "patches": [
+    [
+      "0x8165ee00",
+      "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "70402de928408ae20258a0e368609fe50400a0e10110a0e3202085e236ff2fe1000050e30600000a0a0070e3020855030158a003f5ffff0a0159a0e30000a0e3000084e540008ae230c09fe53cff2fe10000a0e348008ae5010955e3000094151f00801205004a001f00c0e30510a0e10a20a0e10020a0017080bde8585d0000887d0100",
+      "adaptive_buffer"
+    ],
+    [
+      "0x8165ee84",
+      "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "70402de97800b1e863c823e0ffc8cce36334a0e12c3423e064c824e0ffc8cce36444a0e12c4424e065c825e0ffc8cce36554a0e12c5425e066c826e0ffc8cce36664a0e12c6426e07800a0e8102052e2ebffff1a7080bde8",
+      "exact relocated V4 repack"
+    ],
+    [
+      "0x8165eedc",
+      "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "1f402de944008ae234c09fe53cff2fe10f00bde8e3ffffeb4c008ae224c09fe53cff2fe14c009ae544409ae5040050e07d04804248409ae5040080e048008ae51080bde8887d0100887d0100",
+      "timed_swap"
+    ],
+    [
+      "0x8165ef28",
+      "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "4cc09fe53cff2fe11000001a4c008ae240c09fe53cff2fe14c209ae540009ae5002052e07d2482422c109ae528009fe548309ae530509ae52d0081e80800a0e11020a0e30030a0e310c09fe53cff2fe10cf09fe56c3ccc00887d01005031303180911c00003ccc00",
+      "timing_footer"
+    ],
+    [
+      "0x6bf770",
+      "10b5544620462830",
+      "04f01fe500ee6581",
+      "adaptive buffer veneer"
+    ],
+    [
+      "0x6bf778",
+      "01210b4a0b4b9847002804d1",
+      "0811181a04f01fe528ef6581",
+      "only successful final chunk reaches footer"
+    ],
+    [
+      "0x6bf784",
+      "a06a1f300121090404e00021a16201218903601a1f229043",
+      "10402de9404ef2eb010080e2030050e30000a0031080bde8",
+      "menu cursor mapping; global getter unchanged"
+    ],
+    [
+      "0x6bf79c",
+      "22460b0c00d1024610bd00bf20000100585d0000",
+      "020056e30160a0030060a013060197e79856edea",
+      "row-specific bitmap mapping"
+    ],
+    [
+      "0xcc3b60",
+      "02efe7fa",
+      "02efe7eb",
+      "call adaptive ARM buffer veneer"
+    ],
+    [
+      "0xcc3bfc",
+      "e7ffff1a",
+      "ddeee7ea",
+      "final iteration conditional veneer"
+    ],
+    [
+      "0xcc3fa8",
+      "70402de97800b1e8",
+      "04f01fe5dcee6581",
+      "timed swap veneer"
+    ],
+    [
+      "0x6bf568",
+      "012000e2032062e2",
+      "0220a0030320a033",
+      "display index2 Normal; 0/1 Fine"
+    ],
+    [
+      "0x6bf584",
+      "020050e3",
+      "000050e3",
+      "display index0 selects RAW"
+    ],
+    [
+      "0x6bf674",
+      "e8ff7a00b85121003c005400280054002f000000",
+      "e4ed6581b85121003c00540028005400007f0000",
+      "menu row content, coordinate preserved"
+    ],
+    [
+      "0x6bf688",
+      "f2ff7a00b85121003c0088002800880030000000",
+      "e8ff7a00b85121003c008800280088002f000000",
+      "menu row content, coordinate preserved"
+    ],
+    [
+      "0x6bf69c",
+      "e4ed6581b85121003c00bc002800bc00007f0000",
+      "f2ff7a00b85121003c00bc002800bc0030000000",
+      "menu row content, coordinate preserved"
+    ],
+    [
+      "0x6bf62c",
+      "010055e30460a0310000a083f556ed8a010056e30060a083060197e7f156edea",
+      "010055e30460a0310000a083f556ed8a5600000a010056e30060a083560000ea",
+      "preserve bitmap current state; remap row index"
+    ],
+    [
+      "0x35f1b8",
+      "b4cfffeb",
+      "71810deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x353388",
+      "40ffffeb",
+      "fdb00deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x353454",
+      "0dffffeb",
+      "cab00deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x3534a0",
+      "fafeffeb",
+      "b7b00deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x35a914",
+      "dde1ffeb",
+      "9a930deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x36999c",
+      "bba5ffeb",
+      "78570deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x369d30",
+      "d6a4ffeb",
+      "93560deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x369f40",
+      "52a4ffeb",
+      "0f560deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x36a1d4",
+      "ada3ffeb",
+      "6a550deb",
+      "menu cursor logical-to-display conversion"
+    ],
+    [
+      "0x75a16c",
+      "90303500",
+      "84f76b00",
+      "native key 0x114 indirect menu cursor callback"
+    ]
+  ]
+}

@@ -1,0 +1,60 @@
+Release package build verification — 24 December 2026
+Test host: Linux, Python 3.12. Windows wrapper supplied but not executed on Windows.
+Clean source tree, external exact stock file, no prior firmware candidates.
+=== Assembly + journals ===
+HEADER_HELPER 0x6bf6b0 60
+NAME_HELPER 0x6bf6ec 132
+BUFFER_HELPER 0x6bf770 64
+FILL_HELPER 0x6bf7b0 80
+core 792 first remaining 0 main remaining 624
+LOCK_HELPER 164
+SOURCE_HELPER 232
+META_HELPER 200
+PROBE_HELPER 12
+main end 0xcc3fa4 limit 0xcc3fa8
+V9 linked gate 0xcc3c6c main 1504 text extension 704 high 1536 actual high 1508 bytes
+low veneers ['0x6bf540', '0x6bf548', '0x6bf550', '0x6bf558'] high entries ['0x8165e800', '0x8165e8f0', '0x8165e9cc', '0x8165e9dc'] profile 0x8165eba8 marker 0xcc3f9c
+packed section margins 887 170 43
+PASS checksums, exact reload, four patched native words, preserved stock data, other records unchanged
+candidate 70624672 9aec3da898114f020e1ed030c31aa59a7f0ac7b0bea62ed4d75959370e639ccf
+ARM 0x8165ea54: e1a02080 -> e1a02100
+ARM 0x8165ea60: e1a02083 -> e1a02103
+Changed decoded bytes: ['0x32', '0x33', '0x34', '0x35', '0x36', '0x37', '0x73fd54', '0x73fd55', '0x73fd60', '0x73fd61']
+PASS exact V9 baseline; six record checksums; other five records byte-for-byte; only two code words and main checksum altered
+candidate 70624672 b71aba374bec3343761ca1fe75e0c36682a9cddef251e8ab79d34721a51b1034
+Exact V10 SHA-256: 355942b443026ba4191d9d1ceb6a1038f4e0484ead8ff92358d93ecdf8201df6
+Exact V10.1 SHA-256: 710cdb5daa9a95dc60d4629893e57cb0878027f1501dfed6af00642e2947f9b8
+Exact V10.2 SHA-256: 22cef3b51f7501838cf97c837ef076ddec5df35aaefc7db1ff1967b6c35be64d
+Exact V10.3 SHA-256: 4e73425e549486f4d61ebb7f5b874cf67609020422c1d7f07d28c59ee847d2c5
+PASS exact base, 6 record checksums, 5 unchanged records, changed spans and exact main readback
+V10.4 SHA-256 002bded316a4cc70ee114070b1affea88d1be6dcf1d740a83901650f7af3b518 70624672
+PASS exact base, 6 record checksums, 5 unchanged records, exact patch journal, .rtosmem end unchanged, text packed 4230482 -> 4230482 margin 686
+V10.5 SHA-256 5f0b3c1e2d477f9a0283a19ab2eb7559db59b326ab207aacbe2183a43e5da3e0 70624672
+PASS exact tested V10.5
+<local test output>
+5f0b3c1e2d477f9a0283a19ab2eb7559db59b326ab207aacbe2183a43e5da3e0
+
+=== Standard-library prelinked + journals ===
+packed section margins 887 170 43
+PASS checksums, exact reload, four patched native words, preserved stock data, other records unchanged
+candidate 70624672 9aec3da898114f020e1ed030c31aa59a7f0ac7b0bea62ed4d75959370e639ccf
+ARM 0x8165ea54: e1a02080 -> e1a02100
+ARM 0x8165ea60: e1a02083 -> e1a02103
+Changed decoded bytes: ['0x32', '0x33', '0x34', '0x35', '0x36', '0x37', '0x73fd54', '0x73fd55', '0x73fd60', '0x73fd61']
+PASS exact V9 baseline; six record checksums; other five records byte-for-byte; only two code words and main checksum altered
+candidate 70624672 b71aba374bec3343761ca1fe75e0c36682a9cddef251e8ab79d34721a51b1034
+Exact V10 SHA-256: 355942b443026ba4191d9d1ceb6a1038f4e0484ead8ff92358d93ecdf8201df6
+Exact V10.1 SHA-256: 710cdb5daa9a95dc60d4629893e57cb0878027f1501dfed6af00642e2947f9b8
+Exact V10.2 SHA-256: 22cef3b51f7501838cf97c837ef076ddec5df35aaefc7db1ff1967b6c35be64d
+Exact V10.3 SHA-256: 4e73425e549486f4d61ebb7f5b874cf67609020422c1d7f07d28c59ee847d2c5
+PASS exact base, 6 record checksums, 5 unchanged records, changed spans and exact main readback
+V10.4 SHA-256 002bded316a4cc70ee114070b1affea88d1be6dcf1d740a83901650f7af3b518 70624672
+PASS exact base, 6 record checksums, 5 unchanged records, exact patch journal, .rtosmem end unchanged, text packed 4230482 -> 4230482 margin 686
+V10.5 SHA-256 5f0b3c1e2d477f9a0283a19ab2eb7559db59b326ab207aacbe2183a43e5da3e0 70624672
+PASS exact tested V10.5
+<local test output>
+5f0b3c1e2d477f9a0283a19ab2eb7559db59b326ab207aacbe2183a43e5da3e0
+
+Both generated BINs compared byte for byte to original tested V10.5: PASS.
+Wrong input (V10.5 instead of stock) rejected without writing output: PASS.
+Verification-only CLI against tested BIN: PASS.

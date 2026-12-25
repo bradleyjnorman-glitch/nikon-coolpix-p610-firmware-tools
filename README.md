@@ -1,6 +1,25 @@
 # Nikon COOLPIX P610 firmware tools
 
-Offline static analysis of expanded Nikon COOLPIX P610 firmware v1.3. This initial contribution documents firmware analysis only; no RAW capture patch is included or claimed.
+Firmware research and NativeDNG for the Nikon COOLPIX P610, based on official V1.3 firmware.
+
+## NativeDNG 1.0 — first public source release
+
+Adds a **Fine+RAW** image quality option: genuine 12-bit Bayer DNG plus Fine JPEG for eligible full-resolution single shots in P/A/S/M. Continuous and pre-shooting remain JPEG-only. Measured RAW transaction time averaged approximately 1.48 seconds in the final 13-shot test; this is not total shutter-to-ready latency.
+
+- **[Download NativeDNG 1.0 source ZIP](native-dng-1.0/P610_NativeDNG_1.0_Source.zip)** (236,818 bytes).
+- [Build instructions and source](native-dng-1.0/README.md)
+- [Installation and limitations](native-dng-1.0/INSTALL.md)
+- [Physical and offline validation](native-dng-1.0/VALIDATION.md)
+- [Developer source layout](native-dng-1.0/SOURCE.md)
+- [Reproducibility transcripts](native-dng-1.0/BUILD_VERIFICATION.txt)
+
+NativeDNG 1.0 is the public name for the exact physically tested development build V10.5. The original ZIP contents and binary hashes have not changed. ZIP SHA-256: `b1db1e322541b759e51bace5bdea8d35444bb32a2934f965abed6020ed3a6b09`. Both build routes reproduced the exact tested firmware from official Nikon V1.3. The Windows launcher has not independently been run on Windows.
+
+**Warning:** Experimental; not Nikon-approved. Tested on one camera; no verified brick recovery. Neither complete original nor modified Nikon firmware images are included. Obtain stock directly from Nikon and build locally. No open-source license or permission to redistribute Nikon material is asserted.
+
+## Original static-analysis tools
+
+The following is the original research contribution, retained for reproducibility.
 
 ## Firmware identity
 
@@ -29,4 +48,4 @@ The export and index contain firmware-derived material; the local originals also
 
 25,014 identified functions, 25,014 successful decompilations, zero reported failures; 1,628,934 recognized instructions, 665,020 stored cross-references and 152,330 recorded call relationships. Instruction bytes were checked against the mapped image. Decompilation is approximate, and indirect calls, unclassified regions and runtime behavior remain unresolved. Successful decompilation does not imply semantic correctness.
 
-See `audit_counts.json` for the original index audit. RAW capture research is deliberately deferred to a later contribution.
+See `audit_counts.json` for the original index audit. NativeDNG 1.0 is documented above; the original research tools remain unchanged.
