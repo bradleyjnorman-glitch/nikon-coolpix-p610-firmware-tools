@@ -8,7 +8,7 @@ This is an experimental modification tested on one Nikon COOLPIX P610. The autho
 | Low-contrast planter, 1200 mm, finer step only | 2/6 visually focused. |
 | Same target, 1200 mm, final reduced offset and finer step | 6/9 visually focused. |
 | Same target, 1000 mm, final build | 3/4 visually focused. |
-| Final varied walk, indoor and outdoor, 24–1440 mm equivalent | 17/18 native focus confirmations, all nine outdoor frames accepted. One clear failure at 300 mm indoors. Some accepted indoor frames were soft at 0.4–0.77 seconds handheld; motion blur is a plausible contributor. 1440 mm is digital zoom. |
+| Final varied walk, indoor and outdoor, 24–1440 mm equivalent | 17/18 native focus confirmations, all nine outdoor frames accepted. One clear failure at 300 mm indoors. Some accepted indoor frames were soft at 0.4–0.77 seconds handheld; motion blur is a plausible contributor. 1440 mm is full optical zoom, confirmed by EXIF actual focal length 258 mm and no digital zoom, matching [Nikon’s specifications](https://www.nikon.com/company/news/2015/0210_cpx_02/). |
 
 These are actual small test batches, not a controlled stock-versus-modified benchmark or evidence of a universal percentage improvement. Native confirmation is not proof of sharpness. Dense search may increase time in a full sweep, while low-contrast errors and hunting still occur. The final build was accepted by the camera owner after this real-world use. No further experimental tuning was warranted on available evidence.
 

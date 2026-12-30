@@ -26,7 +26,7 @@ The original NativeDNG 1.0 source and build path are included unchanged, beside 
 ## What changed
 
 - Native adaptive lower-frequency contrast filters are used in two selected scene states; the existing special low-frequency policy is retained.
-- At full optical zoom only, a coarse focus search may sample more closely (42 to 30 native motor-position units) when the original effective range fits safely within the camera's existing sample capacity. Otherwise the original 42 is retained. Fine search steps and other zoom positions are unchanged.
+- At the 1200 mm equivalent optical zoom position only (native index 40; the P610 actually reaches 1440 mm optically), a coarse focus search may sample more closely (42 to 30 native motor-position units) when the original effective range fits safely within the camera's existing sample capacity. Otherwise the original 42 is retained. Fine search steps and other zoom positions, including 1440 mm, are unchanged.
 - One native mode-8, filter-1 contrast offset callback returns 36 instead of 45. This targets the signal conditions seen in the low-contrast planter tests.
 - Original focus confirmation and rejection checks, motor travel limits, exposure/gain policies and the NativeDNG capture path are retained. No rejection flag is forced to success.
 
