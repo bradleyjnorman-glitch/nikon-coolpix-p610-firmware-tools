@@ -1,0 +1,6 @@
+PASS exact stage SHA-256 6687c4c8c518873fc3b0e5947b4a0ea32e5b95eab3335815cd2981ff370b8f32
+PASS exact stage SHA-256 f36d5fdf830843514dd0039b04199e12f0b8ebd9a5d67b2ac30a0bd65fd599a9
+PASS exact tested NativeDNG + AF: ../verified/firmware/firmware.bin
+PASS exact tested NativeDNG + AF SHA-256 f36d5fdf830843514dd0039b04199e12f0b8ebd9a5d67b2ac30a0bd65fd599a9
+EXACT byte comparison: built output equals physically tested private Trial 4 binary.
+Test host Linux. Exact NativeDNG 1.0 input. Windows launcher not run.

@@ -2,6 +2,20 @@
 
 Firmware research and NativeDNG for the Nikon COOLPIX P610, based on official V1.3 firmware.
 
+## NativeDNG + AF — autofocus update (30 December 2026)
+
+The latest camera-tested build retains NativeDNG 1.0 and improves the contrast-detection autofocus policy for difficult low-contrast subjects. It uses adaptive contrast filters, a bounded finer search at full optical zoom and a targeted contrast-offset adjustment. Existing focus-confirmation checks and physical travel limits remain intact.
+
+- **[Download NativeDNG + AF source ZIP](native-dng-af/P610_NativeDNG_AF_Source.zip)** (247,606 bytes).
+- [Build instructions](native-dng-af/README.md)
+- [Installation and limitations](native-dng-af/INSTALL.md)
+- [AF test results and validation](native-dng-af/VALIDATION.md)
+- [AF patch journal](native-dng-af/af_patches.json) · [builder source](native-dng-af/patch_af.py)
+
+The final varied photo walk produced 17/18 native focus confirmations (all nine outdoor photos accepted); these are small real-world test batches, not a controlled before/after benchmark. Full 12-bit DNG capture was checked in the preceding AF test build, and the final change leaves the RAW path intact. The exact tested final firmware SHA-256 is `f36d5fdf830843514dd0039b04199e12f0b8ebd9a5d67b2ac30a0bd65fd599a9`. The source ZIP SHA-256 is `859f14ae3c7775a45217794ed5b9688e0c1d0774f5aa49f675dda8788b667ef0`.
+
+**Experimental, tested on one camera; no verified brick recovery.** Source-only. Build locally from Nikon's official V1.3 or the exact NativeDNG 1.0 firmware. The original NativeDNG 1.0 release remains available below without changes.
+
 ## NativeDNG 1.0 — first public source release
 
 Adds a **Fine+RAW** image quality option: genuine 12-bit Bayer DNG plus Fine JPEG for eligible full-resolution single shots in P/A/S/M. Continuous and pre-shooting remain JPEG-only. Measured RAW transaction time averaged approximately 1.48 seconds in the final 13-shot test; this is not total shutter-to-ready latency.
